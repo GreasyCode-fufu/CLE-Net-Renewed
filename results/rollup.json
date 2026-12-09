@@ -1,0 +1,74 @@
+{
+  "baseline": {
+    "macro_f1": 0.9716616425659317,
+    "overall_accuracy": 0.9716435185185186,
+    "auc_roc_macro": 0.9965426184603607,
+    "auc_pr_macro": 0.9936993222931568,
+    "balanced_accuracy": 0.9715787684537684,
+    "macro_specificity": 0.9857397342995169,
+    "kappa": 0.9573637497248054,
+    "mcc": 0.9573710021495228,
+    "forwards": 4.0
+  },
+  "selected": "runs/followup/replayed_acquisition_spectral_d4",
+  "selected_metrics": {
+    "macro_f1": 0.9768274604216769,
+    "overall_accuracy": 0.9768518518518519,
+    "auc_roc_macro": 0.9980916219354569,
+    "auc_pr_macro": 0.9963550087045893,
+    "balanced_accuracy": 0.9765200077700077,
+    "macro_specificity": 0.988299617552335,
+    "kappa": 0.9651862343949438,
+    "mcc": 0.9652169437521904,
+    "forwards": 11.160300925925926
+  },
+  "balanced": "runs/followup/replayed_acquisition_spectral_d4",
+  "balanced_metrics": {
+    "macro_f1": 0.9768274604216769,
+    "overall_accuracy": 0.9768518518518519,
+    "auc_roc_macro": 0.9980916219354569,
+    "auc_pr_macro": 0.9963550087045893,
+    "balanced_accuracy": 0.9765200077700077,
+    "macro_specificity": 0.988299617552335,
+    "kappa": 0.9651862343949438,
+    "mcc": 0.9652169437521904,
+    "forwards": 11.160300925925926
+  },
+  "efficient": "runs/followup/replayed_acquisition_rank_native",
+  "efficient_metrics": {
+    "macro_f1": 0.9768274604216769,
+    "overall_accuracy": 0.9768518518518519,
+    "auc_roc_macro": 0.9976871375477296,
+    "auc_pr_macro": 0.9955731692509516,
+    "balanced_accuracy": 0.9765200077700077,
+    "macro_specificity": 0.988299617552335,
+    "kappa": 0.9651862343949438,
+    "mcc": 0.9652169437521904,
+    "forwards": 3.160300925925926
+  },
+  "full_replays": 32,
+  "used_percent_on_archive": 81,
+  "previous": "runs/followup/replayed_project_compact",
+  "previous_metrics": {
+    "macro_f1": 0.9733695438722788,
+    "overall_accuracy": 0.9733796296296297,
+    "auc_roc_macro": 0.9977356848105262,
+    "auc_pr_macro": 0.9957013573004725,
+    "balanced_accuracy": 0.9732703638953639,
+    "macro_specificity": 0.9866087962962963,
+    "kappa": 0.9599731354835208,
+    "mcc": 0.9599949678190359,
+    "forwards": 9.903935185185185
+  },
+  "delta_from_previous": {
+    "macro_f1": 0.003457916549398088,
+    "overall_accuracy": 0.00347222222222221,
+    "auc_roc_macro": 0.0003559371249306498,
+    "auc_pr_macro": 0.0006536514041167729,
+    "balanced_accuracy": 0.0032496438746437706,
+    "macro_specificity": 0.0016908212560386993,
+    "kappa": 0.005213098911422964,
+    "mcc": 0.005221975933154432,
+    "forwards": 1.2563657407407405
+  }
+}

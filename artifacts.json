@@ -1,0 +1,17 @@
+{
+  "42": {
+    "baseline": "e55b4a9d171785f3278dc3e2c7bf72e13836e5edb0dd10de332a2d0c6464e12b",
+    "scratch": "9ee45ad6f3fd4ca59499eea5ee9db8f7ca12baf12d88154890d9d6a2e6540018",
+    "imagenet_haar_support": "0cb4a4a6bb2e189bf206c3f28035a2e3c61f27b888525bd5c96a710af9bd730b"
+  },
+  "43": {
+    "baseline": "56861f2adcb2068aac5def9eba3908b13712881bb5a1c0f8b84e162a919a3725",
+    "scratch": "37d961edf7f3aeb7d22340488d539c0ad22ff8b2638b1f4a002c5a5154c98051",
+    "imagenet_haar_support": "3b164abb9329332c392caca1ebe9ea2b38cffc5cabb200839cc3f49955c2efee"
+  },
+  "44": {
+    "baseline": "19a88f804ef2eb51ad7fd097844d2e070793fe538a031854b7b7ea3a8cef928a",
+    "scratch": "50a8c12d9a2717a3453bb5bce3aaa8b30d898a32cbb2ee42a39de52052e7b56e",
+    "imagenet_haar_support": "67e65c01bf2fdfe3ff72f85ba76d2aeafc6653ba42ef5c07495574b3853bfcb6"
+  }
+}

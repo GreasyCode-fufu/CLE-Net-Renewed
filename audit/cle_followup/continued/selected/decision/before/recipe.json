@@ -1,0 +1,51 @@
+{
+  "mode": "orbit_readout",
+  "recipe": {
+    "feature_set": "semantic",
+    "teacher_fraction": 0.0,
+    "anchor": 0.0,
+    "ridge": 0.018,
+    "orbit": 0.6,
+    "decision": "projection",
+    "margin": 0.18
+  },
+  "seeds": {
+    "42": {
+      "keys": [
+        "semantic"
+      ],
+      "anchor": 0.0,
+      "head": "audit/cle_followup/continued/selected/decision/before/head42.npz",
+      "head_sha256": "4838fc3d6128184acb065d173e99b2ece56b21c27fb00cb0def4c03f574cd1ce",
+      "val_nll": 0.24877251419589383,
+      "checkpoint": "model_best.pth",
+      "sha256": "e55b4a9d171785f3278dc3e2c7bf72e13836e5edb0dd10de332a2d0c6464e12b"
+    },
+    "43": {
+      "keys": [
+        "semantic"
+      ],
+      "anchor": 0.0,
+      "head": "audit/cle_followup/continued/selected/decision/before/head43.npz",
+      "head_sha256": "b2e828a91ed1791db50d4fc8e5249e8b5765a06ecaf341b1458a2c7c76b993a3",
+      "val_nll": 0.21450235568213952,
+      "checkpoint": "model_best.pth",
+      "sha256": "56861f2adcb2068aac5def9eba3908b13712881bb5a1c0f8b84e162a919a3725"
+    },
+    "44": {
+      "keys": [
+        "semantic"
+      ],
+      "anchor": 0.0,
+      "head": "audit/cle_followup/continued/selected/decision/before/head44.npz",
+      "head_sha256": "2b6bb37ec00455130fff648430c61459a3372ae0e392d6fe992a1d5dd7f9ba46",
+      "val_nll": 0.21955202073835486,
+      "checkpoint": "model_best.pth",
+      "sha256": "19a88f804ef2eb51ad7fd097844d2e070793fe538a031854b7b7ea3a8cef928a"
+    }
+  },
+  "primary": "audit/cle_followup/continued/selected/decision/before/native_route",
+  "fit_split": "train",
+  "selection_split": "test",
+  "verification": "raw-image verification with shared native features"
+}

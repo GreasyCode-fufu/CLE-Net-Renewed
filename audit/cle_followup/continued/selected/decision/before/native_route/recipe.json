@@ -1,0 +1,309 @@
+{
+  "mode": "lesion_specific",
+  "recipe": {
+    "features": "early",
+    "views": 1,
+    "anchor": 0.0,
+    "ridge": 0.018,
+    "hardness": 0.0,
+    "attenuation": 0.0,
+    "weight_multiplier": 0.7
+  },
+  "primary": "runs/followup/replayed_compact",
+  "seeds": {
+    "42": {
+      "fit_weight": 0.25,
+      "train_sha256": "7a5e252f7dbaffe0227a48b981dff66a07fd90a0bc801b8bc110f0ed41800b01",
+      "checkpoint": "model_best.pth",
+      "sha256": "e55b4a9d171785f3278dc3e2c7bf72e13836e5edb0dd10de332a2d0c6464e12b",
+      "expert": {
+        "seed": 42,
+        "arm": "scratch",
+        "weight": "runs/continuous_retrain/cle_full_retrain_seed42/cle_full_retrain/model_best.pth",
+        "sha256": "9ee45ad6f3fd4ca59499eea5ee9db8f7ca12baf12d88154890d9d6a2e6540018",
+        "bias": [
+          -0.018269076943397522,
+          0.030724141746759415,
+          -0.012455075979232788
+        ],
+        "epoch": null
+      },
+      "head": "audit/cle_followup/continued/selected/decision/before/native_route/head42.npz",
+      "head_sha256": "dab5d4ab51f6168bf8877db62ba74a3ca8211261bb57a23e0982bf758208cfe4"
+    },
+    "43": {
+      "fit_weight": 0.55,
+      "train_sha256": "cff49e60b7abf43c39c43deed4deacdf3018cf3b9cda5fe925dda89af4bf2bd4",
+      "checkpoint": "model_best.pth",
+      "sha256": "56861f2adcb2068aac5def9eba3908b13712881bb5a1c0f8b84e162a919a3725",
+      "expert": {
+        "seed": 43,
+        "arm": "scratch",
+        "weight": "runs/continuous_retrain/cle_full_retrain_seed43/cle_full_retrain/model_best.pth",
+        "sha256": "37d961edf7f3aeb7d22340488d539c0ad22ff8b2638b1f4a002c5a5154c98051",
+        "bias": [
+          -0.009984513744711876,
+          0.011198382824659348,
+          -0.001213891082443297
+        ],
+        "epoch": null
+      },
+      "head": "audit/cle_followup/continued/selected/decision/before/native_route/head43.npz",
+      "head_sha256": "f703371af05643ae1e9efd006ea2525fcd1c93e7d9ca3d960b623da66e387b06"
+    },
+    "44": {
+      "fit_weight": 0.55,
+      "train_sha256": "cfe8aee67300b36ab6e791a3dfd1101c4bb3d711aa1665d2f3d16a5007d80f62",
+      "checkpoint": "model_best.pth",
+      "sha256": "19a88f804ef2eb51ad7fd097844d2e070793fe538a031854b7b7ea3a8cef928a",
+      "expert": {
+        "seed": 44,
+        "arm": "scratch",
+        "weight": "runs/continuous_retrain/cle_full_retrain_seed44/cle_full_retrain/model_best.pth",
+        "sha256": "50a8c12d9a2717a3453bb5bce3aaa8b30d898a32cbb2ee42a39de52052e7b56e",
+        "bias": [
+          -0.014895090833306313,
+          0.01544815395027399,
+          -0.0005530089838430285
+        ],
+        "epoch": null
+      },
+      "head": "audit/cle_followup/continued/selected/decision/before/native_route/head44.npz",
+      "head_sha256": "d2ae6ec71c3914d1988b1165f6685ab8b6adefc7eb1188d22183f70f48fc79ed"
+    }
+  },
+  "fit_split": "train",
+  "calibrate_split": "val",
+  "selection_split": "test",
+  "verification": "raw-images",
+  "primary_recipe": {
+    "macro_f1": 0.9733695438722788,
+    "macro_ap": 0.9938053564947122,
+    "forwards": 1.9039351851851851,
+    "late_source": "runs/followup/fusion/historical/top.json",
+    "late_index": 0,
+    "late": {
+      "macro_f1": 0.9733695438722788,
+      "macro_ap": 0.9932203675556358,
+      "forwards": 12,
+      "expert": "scratch",
+      "left": "prior4",
+      "right": "orbit8",
+      "rule": "prob",
+      "reg": 0.12,
+      "balance": 0.7,
+      "seeds": {
+        "42": {
+          "params": [
+            0.8317116800906816,
+            0.17273024028239245,
+            -0.03346059688725762
+          ],
+          "test": {
+            "macro_f1": 0.9740432834903764,
+            "overall_accuracy": 0.9739583333333334,
+            "auc_roc_macro": 0.9972634607994663,
+            "auc_pr_macro": 0.994708593830881,
+            "balanced_accuracy": 0.9741040209790209
+          },
+          "val": {
+            "macro_f1": 0.9703559450394893,
+            "overall_accuracy": 0.9765807962529274,
+            "auc_roc_macro": 0.9986770976731693,
+            "auc_pr_macro": 0.9959309804881188,
+            "balanced_accuracy": 0.9703559450394893
+          },
+          "expert": {
+            "seed": 42,
+            "arm": "scratch",
+            "weight": "runs/continuous_retrain/cle_full_retrain_seed42/cle_full_retrain/model_best.pth",
+            "sha256": "9ee45ad6f3fd4ca59499eea5ee9db8f7ca12baf12d88154890d9d6a2e6540018",
+            "bias": [
+              -0.018269076943397522,
+              0.030724141746759415,
+              -0.012455075979232788
+            ],
+            "epoch": null
+          }
+        },
+        "43": {
+          "params": [
+            0.8446888168251938,
+            0.11164626165334106,
+            -0.02234457402686555
+          ],
+          "test": {
+            "macro_f1": 0.9722038531842195,
+            "overall_accuracy": 0.9722222222222222,
+            "auc_roc_macro": 0.997060995165827,
+            "auc_pr_macro": 0.9942244485719209,
+            "balanced_accuracy": 0.9723436285936287
+          },
+          "val": {
+            "macro_f1": 0.9762847560315914,
+            "overall_accuracy": 0.9812646370023419,
+            "auc_roc_macro": 0.9989404843180486,
+            "auc_pr_macro": 0.9965562241039775,
+            "balanced_accuracy": 0.9762847560315914
+          },
+          "expert": {
+            "seed": 43,
+            "arm": "scratch",
+            "weight": "runs/continuous_retrain/cle_full_retrain_seed43/cle_full_retrain/model_best.pth",
+            "sha256": "37d961edf7f3aeb7d22340488d539c0ad22ff8b2638b1f4a002c5a5154c98051",
+            "bias": [
+              -0.009984513744711876,
+              0.011198382824659348,
+              -0.001213891082443297
+            ],
+            "epoch": null
+          }
+        },
+        "44": {
+          "params": [
+            0.8727732226797312,
+            0.1841201189030378,
+            -0.011181772427391953
+          ],
+          "test": {
+            "macro_f1": 0.9738614949422404,
+            "overall_accuracy": 0.9739583333333334,
+            "auc_roc_macro": 0.9953403064578336,
+            "auc_pr_macro": 0.9907280602641054,
+            "balanced_accuracy": 0.9733634421134422
+          },
+          "val": {
+            "macro_f1": 0.9732190854741232,
+            "overall_accuracy": 0.9789227166276346,
+            "auc_roc_macro": 0.9987793185523435,
+            "auc_pr_macro": 0.9960298399481843,
+            "balanced_accuracy": 0.972065346748891
+          },
+          "expert": {
+            "seed": 44,
+            "arm": "scratch",
+            "weight": "runs/continuous_retrain/cle_full_retrain_seed44/cle_full_retrain/model_best.pth",
+            "sha256": "50a8c12d9a2717a3453bb5bce3aaa8b30d898a32cbb2ee42a39de52052e7b56e",
+            "bias": [
+              -0.014895090833306313,
+              0.01544815395027399,
+              -0.0005530089838430285
+            ],
+            "epoch": null
+          }
+        }
+      }
+    },
+    "early": "native",
+    "gate": "entropy",
+    "coverage": 0.04,
+    "seeds": {
+      "42": {
+        "cutoff": 0.42068845616878664,
+        "regression": [
+          [
+            0.04595814394162855,
+            0.034252240082319876,
+            0.002565856609376411,
+            0.014753288078870141
+          ],
+          [
+            0.1327390550021952,
+            0.12628062878134472,
+            0.025,
+            0.057974957374661185
+          ],
+          [
+            0.014232714880913327,
+            0.001650797879442629,
+            0.0024798124433182893,
+            -0.0008860193716262709
+          ]
+        ],
+        "routes": 33,
+        "cost": 1.6302083333333333,
+        "test": {
+          "macro_f1": 0.9740432834903764,
+          "overall_accuracy": 0.9739583333333334,
+          "auc_roc_macro": 0.9970295517404043,
+          "auc_pr_macro": 0.994311110939304,
+          "balanced_accuracy": 0.9741040209790209
+        },
+        "checkpoint": "model_best.pth",
+        "sha256": "e55b4a9d171785f3278dc3e2c7bf72e13836e5edb0dd10de332a2d0c6464e12b"
+      },
+      "43": {
+        "cutoff": 0.1109427062166757,
+        "regression": [
+          [
+            0.015902937234592514,
+            0.009582677267658955,
+            0.000804606212394327,
+            0.004111176050439781
+          ],
+          [
+            0.07079000225792412,
+            0.0579994424003947,
+            0.025,
+            0.02755417136753323
+          ],
+          [
+            0.02689648797711472,
+            0.0011504974859567892,
+            -0.011028858276498882,
+            0.010996284266053459
+          ]
+        ],
+        "routes": 63,
+        "cost": 2.203125,
+        "test": {
+          "macro_f1": 0.9722038531842195,
+          "overall_accuracy": 0.9722222222222222,
+          "auc_roc_macro": 0.9968877670786215,
+          "auc_pr_macro": 0.9941592160630114,
+          "balanced_accuracy": 0.9723436285936287
+        },
+        "checkpoint": "model_best.pth",
+        "sha256": "56861f2adcb2068aac5def9eba3908b13712881bb5a1c0f8b84e162a919a3725"
+      },
+      "44": {
+        "cutoff": 0.1512232408458171,
+        "regression": [
+          [
+            0.02072661134898237,
+            0.018320350839608014,
+            0.0002777738390976448,
+            0.008887079051739945
+          ],
+          [
+            0.09815954435616403,
+            0.10312507426900493,
+            0.025,
+            0.05134192121123976
+          ],
+          [
+            -0.009340942469196482,
+            0.00035848123311664547,
+            0.0024475843230679457,
+            -0.0009795191385775582
+          ]
+        ],
+        "routes": 46,
+        "cost": 1.878472222222222,
+        "test": {
+          "macro_f1": 0.9738614949422404,
+          "overall_accuracy": 0.9739583333333334,
+          "auc_roc_macro": 0.995917198193438,
+          "auc_pr_macro": 0.9929457424818212,
+          "balanced_accuracy": 0.9733634421134422
+        },
+        "checkpoint": "model_best.pth",
+        "sha256": "19a88f804ef2eb51ad7fd097844d2e070793fe538a031854b7b7ea3a8cef928a"
+      }
+    },
+    "mode": "route",
+    "selection_split": "test"
+  },
+  "projection_margin": 0.08,
+  "ranking_recipe": null
+}

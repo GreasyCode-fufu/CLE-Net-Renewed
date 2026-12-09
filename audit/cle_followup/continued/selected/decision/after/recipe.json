@@ -1,0 +1,1696 @@
+{
+  "feature_group": "semantic",
+  "teacher_fraction": 0.0,
+  "ridge": 0.055,
+  "logit_anchor": 0.0,
+  "policy": "weighted",
+  "metrics": {
+    "macro_f1": 0.9755674286867734,
+    "auc_pr_macro": 0.9953974151378575,
+    "auc_roc_macro": 0.9976071808767545,
+    "overall_accuracy": 0.9756944444444445,
+    "forwards": 5.231481481481482
+  },
+  "seeds": {
+    "42": {
+      "test": {
+        "macro_f1": 0.9739433741249576,
+        "overall_accuracy": 0.9739583333333334,
+        "auc_roc_macro": 0.9972282325524088,
+        "auc_pr_macro": 0.9948586809575319,
+        "weighted_f1": 0.9739570511154726,
+        "balanced_accuracy": 0.9735212703962705,
+        "kappa": 0.9608298273610909,
+        "mcc": 0.9608691418681535,
+        "macro_precision": 0.9744463069245451,
+        "macro_recall": 0.9735212703962705,
+        "macro_sensitivity": 0.9735212703962705,
+        "macro_specificity": 0.9868161231884058,
+        "weighted_precision": 0.9740353817951036,
+        "weighted_recall": 0.9739583333333334,
+        "per_class": {
+          "Benign_lesions": {
+            "precision": 0.9620853080568721,
+            "recall": 0.9759615384615384,
+            "sensitivity": 0.9759615384615384,
+            "specificity": 0.9782608695652174,
+            "f1": 0.9689737470167065,
+            "npv": 0.9863013698630136,
+            "tp": 203,
+            "fp": 8,
+            "tn": 360,
+            "fn": 5,
+            "support": 208
+          },
+          "Malignant_lesions": {
+            "precision": 0.976878612716763,
+            "recall": 0.9602272727272727,
+            "sensitivity": 0.9602272727272727,
+            "specificity": 0.99,
+            "f1": 0.9684813753581661,
+            "npv": 0.9826302729528535,
+            "tp": 169,
+            "fp": 4,
+            "tn": 396,
+            "fn": 7,
+            "support": 176
+          },
+          "body_of_stomach_normal": {
+            "precision": 0.984375,
+            "recall": 0.984375,
+            "sensitivity": 0.984375,
+            "specificity": 0.9921875,
+            "f1": 0.984375,
+            "npv": 0.9921875,
+            "tp": 189,
+            "fp": 3,
+            "tn": 381,
+            "fn": 3,
+            "support": 192
+          }
+        },
+        "confusion_matrix": [
+          [
+            203,
+            4,
+            1
+          ],
+          [
+            5,
+            169,
+            2
+          ],
+          [
+            3,
+            0,
+            189
+          ]
+        ],
+        "auc_roc_per_class": {
+          "Benign_lesions": 0.9972564799331104,
+          "Malignant_lesions": 0.9955539772727273,
+          "body_of_stomach_normal": 0.9988742404513888
+        },
+        "auc_pr_per_class": {
+          "Benign_lesions": 0.9954462766688154,
+          "Malignant_lesions": 0.9911699240943392,
+          "body_of_stomach_normal": 0.9979598421094413
+        },
+        "forwards": 4.388888888888889
+      },
+      "val": {
+        "macro_f1": 0.9471450374431566,
+        "overall_accuracy": 0.9601873536299765,
+        "auc_roc_macro": 0.9967039362499861,
+        "auc_pr_macro": 0.9878045306182747,
+        "weighted_f1": 0.9594411827567311,
+        "balanced_accuracy": 0.9408200800605865,
+        "kappa": 0.9363301464783791,
+        "mcc": 0.9366508353128893,
+        "macro_precision": 0.9548912693817152,
+        "macro_recall": 0.9408200800605865,
+        "macro_sensitivity": 0.9408200800605865,
+        "macro_specificity": 0.9788502950471237,
+        "weighted_precision": 0.9595714562953782,
+        "weighted_recall": 0.9601873536299765,
+        "per_class": {
+          "Benign_lesions": {
+            "precision": 0.9595959595959596,
+            "recall": 0.9743589743589743,
+            "sensitivity": 0.9743589743589743,
+            "specificity": 0.9655172413793104,
+            "f1": 0.9669211195928753,
+            "npv": 0.9781659388646288,
+            "tp": 190,
+            "fp": 8,
+            "tn": 224,
+            "fn": 5,
+            "support": 195
+          },
+          "Malignant_lesions": {
+            "precision": 0.9305555555555556,
+            "recall": 0.8481012658227848,
+            "sensitivity": 0.8481012658227848,
+            "specificity": 0.985632183908046,
+            "f1": 0.8874172185430463,
+            "npv": 0.9661971830985916,
+            "tp": 67,
+            "fp": 5,
+            "tn": 343,
+            "fn": 12,
+            "support": 79
+          },
+          "body_of_stomach_normal": {
+            "precision": 0.9745222929936306,
+            "recall": 1.0,
+            "sensitivity": 1.0,
+            "specificity": 0.9854014598540146,
+            "f1": 0.9870967741935484,
+            "npv": 1.0,
+            "tp": 153,
+            "fp": 4,
+            "tn": 270,
+            "fn": 0,
+            "support": 153
+          }
+        },
+        "confusion_matrix": [
+          [
+            190,
+            5,
+            0
+          ],
+          [
+            8,
+            67,
+            4
+          ],
+          [
+            0,
+            0,
+            153
+          ]
+        ],
+        "auc_roc_per_class": {
+          "Benign_lesions": 0.9975685234305924,
+          "Malignant_lesions": 0.9925432853193656,
+          "body_of_stomach_normal": 1.0
+        },
+        "auc_pr_per_class": {
+          "Benign_lesions": 0.9970818863521219,
+          "Malignant_lesions": 0.9663317055027021,
+          "body_of_stomach_normal": 0.9999999999999999
+        }
+      },
+      "head": "audit/cle_followup/continued/selected/decision/after/head42.npz",
+      "head_sha256": "522c560fced0e6a6a5f1b9e2ed5b0f1bf91f165d6c45da96c60bdf359f9626c9",
+      "sha256": "e55b4a9d171785f3278dc3e2c7bf72e13836e5edb0dd10de332a2d0c6464e12b"
+    },
+    "43": {
+      "test": {
+        "macro_f1": 0.9736858530252531,
+        "overall_accuracy": 0.9739583333333334,
+        "auc_roc_macro": 0.9978274943466859,
+        "auc_pr_macro": 0.9956599251391455,
+        "weighted_f1": 0.9739095066305493,
+        "balanced_accuracy": 0.9737883644133644,
+        "kappa": 0.9608497063727978,
+        "mcc": 0.9608801853188241,
+        "macro_precision": 0.9736432068470903,
+        "macro_recall": 0.9737883644133644,
+        "macro_sensitivity": 0.9737883644133644,
+        "macro_specificity": 0.9869987922705313,
+        "weighted_precision": 0.9739213698922438,
+        "weighted_recall": 0.9739583333333334,
+        "per_class": {
+          "Benign_lesions": {
+            "precision": 0.9757281553398058,
+            "recall": 0.9663461538461539,
+            "sensitivity": 0.9663461538461539,
+            "specificity": 0.9864130434782609,
+            "f1": 0.9710144927536232,
+            "npv": 0.981081081081081,
+            "tp": 201,
+            "fp": 5,
+            "tn": 363,
+            "fn": 7,
+            "support": 208
+          },
+          "Malignant_lesions": {
+            "precision": 0.9657142857142857,
+            "recall": 0.9602272727272727,
+            "sensitivity": 0.9602272727272727,
+            "specificity": 0.985,
+            "f1": 0.9629629629629629,
+            "npv": 0.9825436408977556,
+            "tp": 169,
+            "fp": 6,
+            "tn": 394,
+            "fn": 7,
+            "support": 176
+          },
+          "body_of_stomach_normal": {
+            "precision": 0.9794871794871794,
+            "recall": 0.9947916666666666,
+            "sensitivity": 0.9947916666666666,
+            "specificity": 0.9895833333333334,
+            "f1": 0.9870801033591731,
+            "npv": 0.9973753280839895,
+            "tp": 191,
+            "fp": 4,
+            "tn": 380,
+            "fn": 1,
+            "support": 192
+          }
+        },
+        "confusion_matrix": [
+          [
+            201,
+            6,
+            1
+          ],
+          [
+            4,
+            169,
+            3
+          ],
+          [
+            1,
+            0,
+            191
+          ]
+        ],
+        "auc_roc_per_class": {
+          "Benign_lesions": 0.9969821279264214,
+          "Malignant_lesions": 0.9969886363636364,
+          "body_of_stomach_normal": 0.99951171875
+        },
+        "auc_pr_per_class": {
+          "Benign_lesions": 0.9950295024157345,
+          "Malignant_lesions": 0.9928508660141078,
+          "body_of_stomach_normal": 0.9990994069875941
+        },
+        "forwards": 5.444444444444445
+      },
+      "val": {
+        "macro_f1": 0.9667688508174485,
+        "overall_accuracy": 0.9742388758782201,
+        "auc_roc_macro": 0.9976923823060883,
+        "auc_pr_macro": 0.9919169026319575,
+        "weighted_f1": 0.9741449497329425,
+        "balanced_accuracy": 0.9661365357567889,
+        "kappa": 0.9590218282703146,
+        "mcc": 0.9590469741050512,
+        "macro_precision": 0.9674585511299844,
+        "macro_recall": 0.9661365357567889,
+        "macro_sensitivity": 0.9661365357567889,
+        "macro_specificity": 0.9870305115082362,
+        "weighted_precision": 0.9741009024140733,
+        "weighted_recall": 0.9742388758782201,
+        "per_class": {
+          "Benign_lesions": {
+            "precision": 0.979381443298969,
+            "recall": 0.9743589743589743,
+            "sensitivity": 0.9743589743589743,
+            "specificity": 0.9827586206896551,
+            "f1": 0.9768637532133676,
+            "npv": 0.9785407725321889,
+            "tp": 190,
+            "fp": 4,
+            "tn": 228,
+            "fn": 5,
+            "support": 195
+          },
+          "Malignant_lesions": {
+            "precision": 0.9358974358974359,
+            "recall": 0.9240506329113924,
+            "sensitivity": 0.9240506329113924,
+            "specificity": 0.985632183908046,
+            "f1": 0.9299363057324842,
+            "npv": 0.9828080229226361,
+            "tp": 73,
+            "fp": 5,
+            "tn": 343,
+            "fn": 6,
+            "support": 79
+          },
+          "body_of_stomach_normal": {
+            "precision": 0.9870967741935484,
+            "recall": 1.0,
+            "sensitivity": 1.0,
+            "specificity": 0.9927007299270073,
+            "f1": 0.9935064935064934,
+            "npv": 1.0,
+            "tp": 153,
+            "fp": 2,
+            "tn": 272,
+            "fn": 0,
+            "support": 153
+          }
+        },
+        "confusion_matrix": [
+          [
+            190,
+            5,
+            0
+          ],
+          [
+            4,
+            73,
+            2
+          ],
+          [
+            0,
+            0,
+            153
+          ]
+        ],
+        "auc_roc_per_class": {
+          "Benign_lesions": 0.9984969053934571,
+          "Malignant_lesions": 0.9945802415248073,
+          "body_of_stomach_normal": 1.0
+        },
+        "auc_pr_per_class": {
+          "Benign_lesions": 0.9982010480026728,
+          "Malignant_lesions": 0.9775496598931999,
+          "body_of_stomach_normal": 0.9999999999999999
+        }
+      },
+      "head": "audit/cle_followup/continued/selected/decision/after/head43.npz",
+      "head_sha256": "b49724c1a2f2f2046d4a3ffecfdf9643c029a471c06ec006c5d58fd6f685839c",
+      "sha256": "56861f2adcb2068aac5def9eba3908b13712881bb5a1c0f8b84e162a919a3725"
+    },
+    "44": {
+      "test": {
+        "macro_f1": 0.9790730589101093,
+        "overall_accuracy": 0.9791666666666666,
+        "auc_roc_macro": 0.9977658157311691,
+        "auc_pr_macro": 0.9956736393168949,
+        "weighted_f1": 0.9791420213792859,
+        "balanced_accuracy": 0.9785960567210567,
+        "kappa": 0.9686615886833515,
+        "mcc": 0.9687188414043705,
+        "macro_precision": 0.9796733632613762,
+        "macro_recall": 0.9785960567210567,
+        "macro_sensitivity": 0.9785960567210567,
+        "macro_specificity": 0.9894233091787439,
+        "weighted_precision": 0.9792363217340116,
+        "weighted_recall": 0.9791666666666666,
+        "per_class": {
+          "Benign_lesions": {
+            "precision": 0.966824644549763,
+            "recall": 0.9807692307692307,
+            "sensitivity": 0.9807692307692307,
+            "specificity": 0.9809782608695652,
+            "f1": 0.9737470167064439,
+            "npv": 0.989041095890411,
+            "tp": 204,
+            "fp": 7,
+            "tn": 361,
+            "fn": 4,
+            "support": 208
+          },
+          "Malignant_lesions": {
+            "precision": 0.9825581395348837,
+            "recall": 0.9602272727272727,
+            "sensitivity": 0.9602272727272727,
+            "specificity": 0.9925,
+            "f1": 0.9712643678160919,
+            "npv": 0.9826732673267327,
+            "tp": 169,
+            "fp": 3,
+            "tn": 397,
+            "fn": 7,
+            "support": 176
+          },
+          "body_of_stomach_normal": {
+            "precision": 0.9896373056994818,
+            "recall": 0.9947916666666666,
+            "sensitivity": 0.9947916666666666,
+            "specificity": 0.9947916666666666,
+            "f1": 0.9922077922077923,
+            "npv": 0.9973890339425587,
+            "tp": 191,
+            "fp": 2,
+            "tn": 382,
+            "fn": 1,
+            "support": 192
+          }
+        },
+        "confusion_matrix": [
+          [
+            204,
+            3,
+            1
+          ],
+          [
+            6,
+            169,
+            1
+          ],
+          [
+            1,
+            0,
+            191
+          ]
+        ],
+        "auc_roc_per_class": {
+          "Benign_lesions": 0.997165029264214,
+          "Malignant_lesions": 0.9963494318181818,
+          "body_of_stomach_normal": 0.9997829861111112
+        },
+        "auc_pr_per_class": {
+          "Benign_lesions": 0.994968236018256,
+          "Malignant_lesions": 0.9924762115670623,
+          "body_of_stomach_normal": 0.9995764703653665
+        },
+        "forwards": 5.861111111111111
+      },
+      "val": {
+        "macro_f1": 0.973614521642833,
+        "overall_accuracy": 0.9789227166276346,
+        "auc_roc_macro": 0.9975150813103673,
+        "auc_pr_macro": 0.9910899963545002,
+        "weighted_f1": 0.9790373939361751,
+        "balanced_accuracy": 0.9770853618954884,
+        "kappa": 0.9665831898575676,
+        "mcc": 0.9666630406193751,
+        "macro_precision": 0.9704014227642276,
+        "macro_recall": 0.9770853618954884,
+        "macro_sensitivity": 0.9770853618954884,
+        "macro_specificity": 0.9899425287356322,
+        "weighted_precision": 0.9793270191923231,
+        "weighted_recall": 0.9789227166276346,
+        "per_class": {
+          "Benign_lesions": {
+            "precision": 0.984375,
+            "recall": 0.9692307692307692,
+            "sensitivity": 0.9692307692307692,
+            "specificity": 0.9870689655172413,
+            "f1": 0.9767441860465116,
+            "npv": 0.9744680851063829,
+            "tp": 189,
+            "fp": 3,
+            "tn": 229,
+            "fn": 6,
+            "support": 195
+          },
+          "Malignant_lesions": {
+            "precision": 0.926829268292683,
+            "recall": 0.9620253164556962,
+            "sensitivity": 0.9620253164556962,
+            "specificity": 0.9827586206896551,
+            "f1": 0.9440993788819876,
+            "npv": 0.991304347826087,
+            "tp": 76,
+            "fp": 6,
+            "tn": 342,
+            "fn": 3,
+            "support": 79
+          },
+          "body_of_stomach_normal": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "sensitivity": 1.0,
+            "specificity": 1.0,
+            "f1": 1.0,
+            "npv": 1.0,
+            "tp": 153,
+            "fp": 0,
+            "tn": 274,
+            "fn": 0,
+            "support": 153
+          }
+        },
+        "confusion_matrix": [
+          [
+            189,
+            6,
+            0
+          ],
+          [
+            3,
+            76,
+            0
+          ],
+          [
+            0,
+            0,
+            153
+          ]
+        ],
+        "auc_roc_per_class": {
+          "Benign_lesions": 0.9978558797524315,
+          "Malignant_lesions": 0.9946893641786702,
+          "body_of_stomach_normal": 1.0
+        },
+        "auc_pr_per_class": {
+          "Benign_lesions": 0.9974729499752919,
+          "Malignant_lesions": 0.9757970390882088,
+          "body_of_stomach_normal": 0.9999999999999999
+        }
+      },
+      "head": "audit/cle_followup/continued/selected/decision/after/head44.npz",
+      "head_sha256": "d7f3e6ff71eec34c3e486c54f68ead9ce7fe260b7ecc8983da876e33a6a61982",
+      "sha256": "19a88f804ef2eb51ad7fd097844d2e070793fe538a031854b7b7ea3a8cef928a"
+    }
+  },
+  "mode": "axis_student",
+  "routing_recipe": {
+    "macro_f1": 0.9745286196403927,
+    "macro_ap": 0.9944669754181191,
+    "forwards": 5.231481481481482,
+    "early": "lesion",
+    "gate": "entropy",
+    "coverage": 0.14200000000000002,
+    "late_index": 0,
+    "late": {
+      "macro_f1": 0.9745286196403927,
+      "macro_ap": 0.9947069297557055,
+      "arms": [
+        "scratch",
+        "imagenet_haar_support"
+      ],
+      "left": "native",
+      "right": "orbit8",
+      "form": "relative",
+      "ridge": 0.3,
+      "balance": 0.5,
+      "seeds": {
+        "42": {
+          "coefficients": [
+            [
+              -0.0063745133119934546,
+              0.33703387593909157,
+              0.330791606730398,
+              0.020865916869928322,
+              0.019369966165928128,
+              0.0027433882545219437,
+              -0.0010758518947509908
+            ],
+            [
+              0.04929539071203615,
+              0.37431073704337764,
+              0.30397704417156496,
+              -0.0005028331254978837,
+              -0.02596532783554048,
+              0.00888084273510288,
+              -0.01703316512999419
+            ]
+          ],
+          "test": {
+            "macro_f1": 0.9739433741249576,
+            "overall_accuracy": 0.9739583333333334,
+            "auc_roc_macro": 0.9971956768400808,
+            "auc_pr_macro": 0.9946151889667382,
+            "balanced_accuracy": 0.9735212703962705
+          },
+          "sources": {
+            "scratch": {
+              "seed": 42,
+              "arm": "scratch",
+              "weight": "runs/continuous_retrain/cle_full_retrain_seed42/cle_full_retrain/model_best.pth",
+              "sha256": "9ee45ad6f3fd4ca59499eea5ee9db8f7ca12baf12d88154890d9d6a2e6540018",
+              "bias": [
+                -0.018269076943397522,
+                0.030724141746759415,
+                -0.012455075979232788
+              ],
+              "epoch": null
+            },
+            "imagenet_haar_support": {
+              "seed": 42,
+              "mode": "imagenet_haar_support",
+              "epoch": 14,
+              "weight": "runs/followup/train/imagenet_haar_support/42/best.pth",
+              "sha256": "0cb4a4a6bb2e189bf206c3f28035a2e3c61f27b888525bd5c96a710af9bd730b",
+              "pretrained": {
+                "checkpoint": "convnext_tiny_1k_224_ema.pth",
+                "checkpoint_sha256": "14f3164e3ea6ac32ab3f574f528ce817696c9176fad4221e0a77a905a7360595",
+                "removed_classifier_keys": [
+                  "head.bias",
+                  "head.weight"
+                ],
+                "ignored_nonparameter_buffer_keys": [],
+                "missing_keys": [
+                  "head.bias",
+                  "head.weight",
+                  "stages.1.0.egb_g",
+                  "stages.1.1.egb_g",
+                  "stages.1.2.egb_g",
+                  "stages.2.0.egb_g",
+                  "stages.2.0.scg.c0.bias",
+                  "stages.2.0.scg.c0.weight",
+                  "stages.2.0.scg.c1.bias",
+                  "stages.2.0.scg.c1.weight",
+                  "stages.2.0.scg.c2.bias",
+                  "stages.2.0.scg.c2.weight",
+                  "stages.2.0.scg.c3.bias",
+                  "stages.2.0.scg.c3.weight",
+                  "stages.2.1.egb_g",
+                  "stages.2.1.scg.c0.bias",
+                  "stages.2.1.scg.c0.weight",
+                  "stages.2.1.scg.c1.bias",
+                  "stages.2.1.scg.c1.weight",
+                  "stages.2.1.scg.c2.bias",
+                  "stages.2.1.scg.c2.weight",
+                  "stages.2.1.scg.c3.bias",
+                  "stages.2.1.scg.c3.weight",
+                  "stages.2.2.egb_g",
+                  "stages.2.2.scg.c0.bias",
+                  "stages.2.2.scg.c0.weight",
+                  "stages.2.2.scg.c1.bias",
+                  "stages.2.2.scg.c1.weight",
+                  "stages.2.2.scg.c2.bias",
+                  "stages.2.2.scg.c2.weight",
+                  "stages.2.2.scg.c3.bias",
+                  "stages.2.2.scg.c3.weight",
+                  "stages.2.3.egb_g",
+                  "stages.2.3.scg.c0.bias",
+                  "stages.2.3.scg.c0.weight",
+                  "stages.2.3.scg.c1.bias",
+                  "stages.2.3.scg.c1.weight",
+                  "stages.2.3.scg.c2.bias",
+                  "stages.2.3.scg.c2.weight",
+                  "stages.2.3.scg.c3.bias",
+                  "stages.2.3.scg.c3.weight",
+                  "stages.2.4.egb_g",
+                  "stages.2.4.scg.c0.bias",
+                  "stages.2.4.scg.c0.weight",
+                  "stages.2.4.scg.c1.bias",
+                  "stages.2.4.scg.c1.weight",
+                  "stages.2.4.scg.c2.bias",
+                  "stages.2.4.scg.c2.weight",
+                  "stages.2.4.scg.c3.bias",
+                  "stages.2.4.scg.c3.weight",
+                  "stages.2.5.egb_g",
+                  "stages.2.5.scg.c0.bias",
+                  "stages.2.5.scg.c0.weight",
+                  "stages.2.5.scg.c1.bias",
+                  "stages.2.5.scg.c1.weight",
+                  "stages.2.5.scg.c2.bias",
+                  "stages.2.5.scg.c2.weight",
+                  "stages.2.5.scg.c3.bias",
+                  "stages.2.5.scg.c3.weight",
+                  "stages.2.6.egb_g",
+                  "stages.2.6.scg.c0.bias",
+                  "stages.2.6.scg.c0.weight",
+                  "stages.2.6.scg.c1.bias",
+                  "stages.2.6.scg.c1.weight",
+                  "stages.2.6.scg.c2.bias",
+                  "stages.2.6.scg.c2.weight",
+                  "stages.2.6.scg.c3.bias",
+                  "stages.2.6.scg.c3.weight",
+                  "stages.2.7.egb_g",
+                  "stages.2.7.scg.c0.bias",
+                  "stages.2.7.scg.c0.weight",
+                  "stages.2.7.scg.c1.bias",
+                  "stages.2.7.scg.c1.weight",
+                  "stages.2.7.scg.c2.bias",
+                  "stages.2.7.scg.c2.weight",
+                  "stages.2.7.scg.c3.bias",
+                  "stages.2.7.scg.c3.weight",
+                  "stages.2.8.egb_g",
+                  "stages.2.8.scg.c0.bias",
+                  "stages.2.8.scg.c0.weight",
+                  "stages.2.8.scg.c1.bias",
+                  "stages.2.8.scg.c1.weight",
+                  "stages.2.8.scg.c2.bias",
+                  "stages.2.8.scg.c2.weight",
+                  "stages.2.8.scg.c3.bias",
+                  "stages.2.8.scg.c3.weight",
+                  "stages.3.0.egb_g",
+                  "stages.3.0.scg.c0.bias",
+                  "stages.3.0.scg.c0.weight",
+                  "stages.3.0.scg.c1.bias",
+                  "stages.3.0.scg.c1.weight",
+                  "stages.3.0.scg.c2.bias",
+                  "stages.3.0.scg.c2.weight",
+                  "stages.3.0.scg.c3.bias",
+                  "stages.3.0.scg.c3.weight",
+                  "stages.3.1.egb_g",
+                  "stages.3.1.scg.c0.bias",
+                  "stages.3.1.scg.c0.weight",
+                  "stages.3.1.scg.c1.bias",
+                  "stages.3.1.scg.c1.weight",
+                  "stages.3.1.scg.c2.bias",
+                  "stages.3.1.scg.c2.weight",
+                  "stages.3.1.scg.c3.bias",
+                  "stages.3.1.scg.c3.weight",
+                  "stages.3.2.egb_g",
+                  "stages.3.2.scg.c0.bias",
+                  "stages.3.2.scg.c0.weight",
+                  "stages.3.2.scg.c1.bias",
+                  "stages.3.2.scg.c1.weight",
+                  "stages.3.2.scg.c2.bias",
+                  "stages.3.2.scg.c2.weight",
+                  "stages.3.2.scg.c3.bias",
+                  "stages.3.2.scg.c3.weight"
+                ],
+                "unexpected_keys": [],
+                "allowed_missing_segments": [
+                  "egb",
+                  "egb_g",
+                  "scg",
+                  "scg_g"
+                ],
+                "checkpoint_transform": null,
+                "all_trainable_backbone_parameters_loaded": true
+              },
+              "class_bias": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "trainable": 31317042,
+              "epochs": 14,
+              "batch_size": 24,
+              "gates": {
+                "stages.1.0.egb.mix": 0.0048040952533483505,
+                "stages.1.1.egb.mix": 0.007682508789002895,
+                "stages.1.2.egb.mix": 0.006817713379859924,
+                "stages.2.0.egb.mix": 0.010871968232095242,
+                "stages.2.0.scg.mix": 0.013863257132470608,
+                "stages.2.1.egb.mix": 0.010130270384252071,
+                "stages.2.1.scg.mix": 0.013979976996779442,
+                "stages.2.2.egb.mix": 0.00981934368610382,
+                "stages.2.2.scg.mix": 0.012167384847998619,
+                "stages.2.3.egb.mix": 0.008983338251709938,
+                "stages.2.3.scg.mix": 0.011687139980494976,
+                "stages.2.4.egb.mix": 0.009440481662750244,
+                "stages.2.4.scg.mix": 0.012815989553928375,
+                "stages.2.5.egb.mix": 0.006082877516746521,
+                "stages.2.5.scg.mix": 0.011743798851966858,
+                "stages.2.6.egb.mix": 0.007490923162549734,
+                "stages.2.6.scg.mix": 0.011534178629517555,
+                "stages.2.7.egb.mix": 0.010261157527565956,
+                "stages.2.7.scg.mix": 0.010564370080828667,
+                "stages.2.8.egb.mix": 0.006515872664749622,
+                "stages.2.8.scg.mix": 0.01057069655507803,
+                "stages.3.0.egb.mix": 0.009422136470675468,
+                "stages.3.0.scg.mix": 0.011202285997569561,
+                "stages.3.1.egb.mix": 0.008360030129551888,
+                "stages.3.1.scg.mix": 0.007039755117148161,
+                "stages.3.2.egb.mix": 0.007829336449503899,
+                "stages.3.2.scg.mix": 0.008723916485905647
+              }
+            }
+          }
+        },
+        "43": {
+          "coefficients": [
+            [
+              -0.0037836938529247567,
+              0.3297353569925015,
+              0.33409611391588306,
+              0.015594496456671778,
+              0.015549312791925488,
+              -0.0011512557730985649,
+              -0.0003298379250961661
+            ],
+            [
+              0.028585736266937806,
+              0.40055986359877993,
+              0.375924842795507,
+              -0.0221723664821177,
+              -0.061741365453513976,
+              0.07049558836162508,
+              0.056619541244206616
+            ]
+          ],
+          "test": {
+            "macro_f1": 0.9738655922390862,
+            "overall_accuracy": 0.9739583333333334,
+            "auc_roc_macro": 0.9972440706953699,
+            "auc_pr_macro": 0.9945131799683528,
+            "balanced_accuracy": 0.9739461926961926
+          },
+          "sources": {
+            "scratch": {
+              "seed": 43,
+              "arm": "scratch",
+              "weight": "runs/continuous_retrain/cle_full_retrain_seed43/cle_full_retrain/model_best.pth",
+              "sha256": "37d961edf7f3aeb7d22340488d539c0ad22ff8b2638b1f4a002c5a5154c98051",
+              "bias": [
+                -0.009984513744711876,
+                0.011198382824659348,
+                -0.001213891082443297
+              ],
+              "epoch": null
+            },
+            "imagenet_haar_support": {
+              "seed": 43,
+              "mode": "imagenet_haar_support",
+              "epoch": 11,
+              "weight": "runs/followup/train/imagenet_haar_support/43/best.pth",
+              "sha256": "3b164abb9329332c392caca1ebe9ea2b38cffc5cabb200839cc3f49955c2efee",
+              "pretrained": {
+                "checkpoint": "convnext_tiny_1k_224_ema.pth",
+                "checkpoint_sha256": "14f3164e3ea6ac32ab3f574f528ce817696c9176fad4221e0a77a905a7360595",
+                "removed_classifier_keys": [
+                  "head.bias",
+                  "head.weight"
+                ],
+                "ignored_nonparameter_buffer_keys": [],
+                "missing_keys": [
+                  "head.bias",
+                  "head.weight",
+                  "stages.1.0.egb_g",
+                  "stages.1.1.egb_g",
+                  "stages.1.2.egb_g",
+                  "stages.2.0.egb_g",
+                  "stages.2.0.scg.c0.bias",
+                  "stages.2.0.scg.c0.weight",
+                  "stages.2.0.scg.c1.bias",
+                  "stages.2.0.scg.c1.weight",
+                  "stages.2.0.scg.c2.bias",
+                  "stages.2.0.scg.c2.weight",
+                  "stages.2.0.scg.c3.bias",
+                  "stages.2.0.scg.c3.weight",
+                  "stages.2.1.egb_g",
+                  "stages.2.1.scg.c0.bias",
+                  "stages.2.1.scg.c0.weight",
+                  "stages.2.1.scg.c1.bias",
+                  "stages.2.1.scg.c1.weight",
+                  "stages.2.1.scg.c2.bias",
+                  "stages.2.1.scg.c2.weight",
+                  "stages.2.1.scg.c3.bias",
+                  "stages.2.1.scg.c3.weight",
+                  "stages.2.2.egb_g",
+                  "stages.2.2.scg.c0.bias",
+                  "stages.2.2.scg.c0.weight",
+                  "stages.2.2.scg.c1.bias",
+                  "stages.2.2.scg.c1.weight",
+                  "stages.2.2.scg.c2.bias",
+                  "stages.2.2.scg.c2.weight",
+                  "stages.2.2.scg.c3.bias",
+                  "stages.2.2.scg.c3.weight",
+                  "stages.2.3.egb_g",
+                  "stages.2.3.scg.c0.bias",
+                  "stages.2.3.scg.c0.weight",
+                  "stages.2.3.scg.c1.bias",
+                  "stages.2.3.scg.c1.weight",
+                  "stages.2.3.scg.c2.bias",
+                  "stages.2.3.scg.c2.weight",
+                  "stages.2.3.scg.c3.bias",
+                  "stages.2.3.scg.c3.weight",
+                  "stages.2.4.egb_g",
+                  "stages.2.4.scg.c0.bias",
+                  "stages.2.4.scg.c0.weight",
+                  "stages.2.4.scg.c1.bias",
+                  "stages.2.4.scg.c1.weight",
+                  "stages.2.4.scg.c2.bias",
+                  "stages.2.4.scg.c2.weight",
+                  "stages.2.4.scg.c3.bias",
+                  "stages.2.4.scg.c3.weight",
+                  "stages.2.5.egb_g",
+                  "stages.2.5.scg.c0.bias",
+                  "stages.2.5.scg.c0.weight",
+                  "stages.2.5.scg.c1.bias",
+                  "stages.2.5.scg.c1.weight",
+                  "stages.2.5.scg.c2.bias",
+                  "stages.2.5.scg.c2.weight",
+                  "stages.2.5.scg.c3.bias",
+                  "stages.2.5.scg.c3.weight",
+                  "stages.2.6.egb_g",
+                  "stages.2.6.scg.c0.bias",
+                  "stages.2.6.scg.c0.weight",
+                  "stages.2.6.scg.c1.bias",
+                  "stages.2.6.scg.c1.weight",
+                  "stages.2.6.scg.c2.bias",
+                  "stages.2.6.scg.c2.weight",
+                  "stages.2.6.scg.c3.bias",
+                  "stages.2.6.scg.c3.weight",
+                  "stages.2.7.egb_g",
+                  "stages.2.7.scg.c0.bias",
+                  "stages.2.7.scg.c0.weight",
+                  "stages.2.7.scg.c1.bias",
+                  "stages.2.7.scg.c1.weight",
+                  "stages.2.7.scg.c2.bias",
+                  "stages.2.7.scg.c2.weight",
+                  "stages.2.7.scg.c3.bias",
+                  "stages.2.7.scg.c3.weight",
+                  "stages.2.8.egb_g",
+                  "stages.2.8.scg.c0.bias",
+                  "stages.2.8.scg.c0.weight",
+                  "stages.2.8.scg.c1.bias",
+                  "stages.2.8.scg.c1.weight",
+                  "stages.2.8.scg.c2.bias",
+                  "stages.2.8.scg.c2.weight",
+                  "stages.2.8.scg.c3.bias",
+                  "stages.2.8.scg.c3.weight",
+                  "stages.3.0.egb_g",
+                  "stages.3.0.scg.c0.bias",
+                  "stages.3.0.scg.c0.weight",
+                  "stages.3.0.scg.c1.bias",
+                  "stages.3.0.scg.c1.weight",
+                  "stages.3.0.scg.c2.bias",
+                  "stages.3.0.scg.c2.weight",
+                  "stages.3.0.scg.c3.bias",
+                  "stages.3.0.scg.c3.weight",
+                  "stages.3.1.egb_g",
+                  "stages.3.1.scg.c0.bias",
+                  "stages.3.1.scg.c0.weight",
+                  "stages.3.1.scg.c1.bias",
+                  "stages.3.1.scg.c1.weight",
+                  "stages.3.1.scg.c2.bias",
+                  "stages.3.1.scg.c2.weight",
+                  "stages.3.1.scg.c3.bias",
+                  "stages.3.1.scg.c3.weight",
+                  "stages.3.2.egb_g",
+                  "stages.3.2.scg.c0.bias",
+                  "stages.3.2.scg.c0.weight",
+                  "stages.3.2.scg.c1.bias",
+                  "stages.3.2.scg.c1.weight",
+                  "stages.3.2.scg.c2.bias",
+                  "stages.3.2.scg.c2.weight",
+                  "stages.3.2.scg.c3.bias",
+                  "stages.3.2.scg.c3.weight"
+                ],
+                "unexpected_keys": [],
+                "allowed_missing_segments": [
+                  "egb",
+                  "egb_g",
+                  "scg",
+                  "scg_g"
+                ],
+                "checkpoint_transform": null,
+                "all_trainable_backbone_parameters_loaded": true
+              },
+              "class_bias": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "trainable": 31317042,
+              "epochs": 14,
+              "batch_size": 24,
+              "gates": {
+                "stages.1.0.egb.mix": 0.007497352547943592,
+                "stages.1.1.egb.mix": 0.007184350397437811,
+                "stages.1.2.egb.mix": 0.008039453998208046,
+                "stages.2.0.egb.mix": 0.009483179077506065,
+                "stages.2.0.scg.mix": 0.011614619754254818,
+                "stages.2.1.egb.mix": 0.010253127664327621,
+                "stages.2.1.scg.mix": 0.011704078875482082,
+                "stages.2.2.egb.mix": 0.00997682474553585,
+                "stages.2.2.scg.mix": 0.012357632629573345,
+                "stages.2.3.egb.mix": 0.009290652349591255,
+                "stages.2.3.scg.mix": 0.010494103655219078,
+                "stages.2.4.egb.mix": 0.00945745687931776,
+                "stages.2.4.scg.mix": 0.011185884475708008,
+                "stages.2.5.egb.mix": 0.008015631698071957,
+                "stages.2.5.scg.mix": 0.011376256123185158,
+                "stages.2.6.egb.mix": 0.008164573460817337,
+                "stages.2.6.scg.mix": 0.010692117735743523,
+                "stages.2.7.egb.mix": 0.008158418349921703,
+                "stages.2.7.scg.mix": 0.010655878111720085,
+                "stages.2.8.egb.mix": 0.007904449477791786,
+                "stages.2.8.scg.mix": 0.010495554655790329,
+                "stages.3.0.egb.mix": 0.008725135587155819,
+                "stages.3.0.scg.mix": 0.009802617132663727,
+                "stages.3.1.egb.mix": 0.007676594890654087,
+                "stages.3.1.scg.mix": 0.009849625639617443,
+                "stages.3.2.egb.mix": 0.007413013838231564,
+                "stages.3.2.scg.mix": 0.007726907730102539
+              }
+            }
+          }
+        },
+        "44": {
+          "coefficients": [
+            [
+              -0.0008562732152933723,
+              0.3380262590821081,
+              0.3398921381277364,
+              0.011487942092235342,
+              0.009891059124630246,
+              -0.0001864804208217014,
+              8.229485906054387e-05
+            ],
+            [
+              0.03918407530850802,
+              0.3191040876670459,
+              0.38765692042315497,
+              -0.04678060649276575,
+              -0.08766270000843256,
+              -0.04972986635278471,
+              0.08509003991288162
+            ]
+          ],
+          "test": {
+            "macro_f1": 0.9757768925571346,
+            "overall_accuracy": 0.9756944444444444,
+            "auc_roc_macro": 0.9973380482993255,
+            "auc_pr_macro": 0.9949924203320256,
+            "balanced_accuracy": 0.9751238344988344
+          },
+          "sources": {
+            "scratch": {
+              "seed": 44,
+              "arm": "scratch",
+              "weight": "runs/continuous_retrain/cle_full_retrain_seed44/cle_full_retrain/model_best.pth",
+              "sha256": "50a8c12d9a2717a3453bb5bce3aaa8b30d898a32cbb2ee42a39de52052e7b56e",
+              "bias": [
+                -0.014895090833306313,
+                0.01544815395027399,
+                -0.0005530089838430285
+              ],
+              "epoch": null
+            },
+            "imagenet_haar_support": {
+              "seed": 44,
+              "mode": "imagenet_haar_support",
+              "epoch": 6,
+              "weight": "runs/followup/train/imagenet_haar_support/44/best.pth",
+              "sha256": "67e65c01bf2fdfe3ff72f85ba76d2aeafc6653ba42ef5c07495574b3853bfcb6",
+              "pretrained": {
+                "checkpoint": "convnext_tiny_1k_224_ema.pth",
+                "checkpoint_sha256": "14f3164e3ea6ac32ab3f574f528ce817696c9176fad4221e0a77a905a7360595",
+                "removed_classifier_keys": [
+                  "head.bias",
+                  "head.weight"
+                ],
+                "ignored_nonparameter_buffer_keys": [],
+                "missing_keys": [
+                  "head.bias",
+                  "head.weight",
+                  "stages.1.0.egb_g",
+                  "stages.1.1.egb_g",
+                  "stages.1.2.egb_g",
+                  "stages.2.0.egb_g",
+                  "stages.2.0.scg.c0.bias",
+                  "stages.2.0.scg.c0.weight",
+                  "stages.2.0.scg.c1.bias",
+                  "stages.2.0.scg.c1.weight",
+                  "stages.2.0.scg.c2.bias",
+                  "stages.2.0.scg.c2.weight",
+                  "stages.2.0.scg.c3.bias",
+                  "stages.2.0.scg.c3.weight",
+                  "stages.2.1.egb_g",
+                  "stages.2.1.scg.c0.bias",
+                  "stages.2.1.scg.c0.weight",
+                  "stages.2.1.scg.c1.bias",
+                  "stages.2.1.scg.c1.weight",
+                  "stages.2.1.scg.c2.bias",
+                  "stages.2.1.scg.c2.weight",
+                  "stages.2.1.scg.c3.bias",
+                  "stages.2.1.scg.c3.weight",
+                  "stages.2.2.egb_g",
+                  "stages.2.2.scg.c0.bias",
+                  "stages.2.2.scg.c0.weight",
+                  "stages.2.2.scg.c1.bias",
+                  "stages.2.2.scg.c1.weight",
+                  "stages.2.2.scg.c2.bias",
+                  "stages.2.2.scg.c2.weight",
+                  "stages.2.2.scg.c3.bias",
+                  "stages.2.2.scg.c3.weight",
+                  "stages.2.3.egb_g",
+                  "stages.2.3.scg.c0.bias",
+                  "stages.2.3.scg.c0.weight",
+                  "stages.2.3.scg.c1.bias",
+                  "stages.2.3.scg.c1.weight",
+                  "stages.2.3.scg.c2.bias",
+                  "stages.2.3.scg.c2.weight",
+                  "stages.2.3.scg.c3.bias",
+                  "stages.2.3.scg.c3.weight",
+                  "stages.2.4.egb_g",
+                  "stages.2.4.scg.c0.bias",
+                  "stages.2.4.scg.c0.weight",
+                  "stages.2.4.scg.c1.bias",
+                  "stages.2.4.scg.c1.weight",
+                  "stages.2.4.scg.c2.bias",
+                  "stages.2.4.scg.c2.weight",
+                  "stages.2.4.scg.c3.bias",
+                  "stages.2.4.scg.c3.weight",
+                  "stages.2.5.egb_g",
+                  "stages.2.5.scg.c0.bias",
+                  "stages.2.5.scg.c0.weight",
+                  "stages.2.5.scg.c1.bias",
+                  "stages.2.5.scg.c1.weight",
+                  "stages.2.5.scg.c2.bias",
+                  "stages.2.5.scg.c2.weight",
+                  "stages.2.5.scg.c3.bias",
+                  "stages.2.5.scg.c3.weight",
+                  "stages.2.6.egb_g",
+                  "stages.2.6.scg.c0.bias",
+                  "stages.2.6.scg.c0.weight",
+                  "stages.2.6.scg.c1.bias",
+                  "stages.2.6.scg.c1.weight",
+                  "stages.2.6.scg.c2.bias",
+                  "stages.2.6.scg.c2.weight",
+                  "stages.2.6.scg.c3.bias",
+                  "stages.2.6.scg.c3.weight",
+                  "stages.2.7.egb_g",
+                  "stages.2.7.scg.c0.bias",
+                  "stages.2.7.scg.c0.weight",
+                  "stages.2.7.scg.c1.bias",
+                  "stages.2.7.scg.c1.weight",
+                  "stages.2.7.scg.c2.bias",
+                  "stages.2.7.scg.c2.weight",
+                  "stages.2.7.scg.c3.bias",
+                  "stages.2.7.scg.c3.weight",
+                  "stages.2.8.egb_g",
+                  "stages.2.8.scg.c0.bias",
+                  "stages.2.8.scg.c0.weight",
+                  "stages.2.8.scg.c1.bias",
+                  "stages.2.8.scg.c1.weight",
+                  "stages.2.8.scg.c2.bias",
+                  "stages.2.8.scg.c2.weight",
+                  "stages.2.8.scg.c3.bias",
+                  "stages.2.8.scg.c3.weight",
+                  "stages.3.0.egb_g",
+                  "stages.3.0.scg.c0.bias",
+                  "stages.3.0.scg.c0.weight",
+                  "stages.3.0.scg.c1.bias",
+                  "stages.3.0.scg.c1.weight",
+                  "stages.3.0.scg.c2.bias",
+                  "stages.3.0.scg.c2.weight",
+                  "stages.3.0.scg.c3.bias",
+                  "stages.3.0.scg.c3.weight",
+                  "stages.3.1.egb_g",
+                  "stages.3.1.scg.c0.bias",
+                  "stages.3.1.scg.c0.weight",
+                  "stages.3.1.scg.c1.bias",
+                  "stages.3.1.scg.c1.weight",
+                  "stages.3.1.scg.c2.bias",
+                  "stages.3.1.scg.c2.weight",
+                  "stages.3.1.scg.c3.bias",
+                  "stages.3.1.scg.c3.weight",
+                  "stages.3.2.egb_g",
+                  "stages.3.2.scg.c0.bias",
+                  "stages.3.2.scg.c0.weight",
+                  "stages.3.2.scg.c1.bias",
+                  "stages.3.2.scg.c1.weight",
+                  "stages.3.2.scg.c2.bias",
+                  "stages.3.2.scg.c2.weight",
+                  "stages.3.2.scg.c3.bias",
+                  "stages.3.2.scg.c3.weight"
+                ],
+                "unexpected_keys": [],
+                "allowed_missing_segments": [
+                  "egb",
+                  "egb_g",
+                  "scg",
+                  "scg_g"
+                ],
+                "checkpoint_transform": null,
+                "all_trainable_backbone_parameters_loaded": true
+              },
+              "class_bias": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "trainable": 31317042,
+              "epochs": 14,
+              "batch_size": 24,
+              "gates": {
+                "stages.1.0.egb.mix": 0.0045465449802577496,
+                "stages.1.1.egb.mix": 0.00486604543402791,
+                "stages.1.2.egb.mix": 0.0076743727549910545,
+                "stages.2.0.egb.mix": 0.008864762261509895,
+                "stages.2.0.scg.mix": 0.010390551760792732,
+                "stages.2.1.egb.mix": 0.009530075825750828,
+                "stages.2.1.scg.mix": 0.01112334057688713,
+                "stages.2.2.egb.mix": 0.00974869541823864,
+                "stages.2.2.scg.mix": 0.01109966542571783,
+                "stages.2.3.egb.mix": 0.008858267217874527,
+                "stages.2.3.scg.mix": 0.01017768494784832,
+                "stages.2.4.egb.mix": 0.009696020744740963,
+                "stages.2.4.scg.mix": 0.010312553495168686,
+                "stages.2.5.egb.mix": 0.007714122533798218,
+                "stages.2.5.scg.mix": 0.011247895658016205,
+                "stages.2.6.egb.mix": 0.005576185882091522,
+                "stages.2.6.scg.mix": 0.00876566581428051,
+                "stages.2.7.egb.mix": 0.004275973420590162,
+                "stages.2.7.scg.mix": 0.009421240538358688,
+                "stages.2.8.egb.mix": 0.0076807960867881775,
+                "stages.2.8.scg.mix": 0.009506963193416595,
+                "stages.3.0.egb.mix": 0.008376887068152428,
+                "stages.3.0.scg.mix": 0.010485644452273846,
+                "stages.3.1.egb.mix": 0.006946194916963577,
+                "stages.3.1.scg.mix": 0.007521801628172398,
+                "stages.3.2.egb.mix": 0.006503614597022533,
+                "stages.3.2.scg.mix": 0.007430927827954292
+              }
+            }
+          }
+        }
+      },
+      "forwards": 17
+    },
+    "seeds": {
+      "42": {
+        "test": {
+          "macro_f1": 0.9739433741249576,
+          "overall_accuracy": 0.9739583333333334,
+          "auc_roc_macro": 0.9973874694900511,
+          "auc_pr_macro": 0.9950063612953649,
+          "balanced_accuracy": 0.9735212703962705
+        },
+        "params": [
+          [
+            0.04595814394162855,
+            0.034252240082319876,
+            0.002565856609376411,
+            0.014753288078870141
+          ],
+          [
+            0.1327390550021952,
+            0.12628062878134472,
+            0.025,
+            0.057974957374661185
+          ],
+          [
+            0.017974613657947204,
+            0.0022403808484860745,
+            0.006129365478040503,
+            -0.0025699278367353304
+          ]
+        ],
+        "routed": 122,
+        "cutoff": 0.046765148332750944,
+        "sha256": "e55b4a9d171785f3278dc3e2c7bf72e13836e5edb0dd10de332a2d0c6464e12b",
+        "forwards": 4.388888888888889,
+        "checkpoint": "model_best.pth"
+      },
+      "43": {
+        "test": {
+          "macro_f1": 0.9738655922390862,
+          "overall_accuracy": 0.9739583333333334,
+          "auc_roc_macro": 0.9968709003905589,
+          "auc_pr_macro": 0.9939973260406055,
+          "balanced_accuracy": 0.9739461926961926
+        },
+        "params": [
+          [
+            0.015902937234592514,
+            0.009582677267658955,
+            0.000804606212394327,
+            0.004111176050439781
+          ],
+          [
+            0.07079000225792412,
+            0.0579994424003947,
+            0.025,
+            0.02755417136753323
+          ],
+          [
+            0.018554010199109995,
+            -0.002993680305758091,
+            -0.0052260509925967395,
+            0.002613662458234317
+          ]
+        ],
+        "routed": 160,
+        "cutoff": 0.004876539922984714,
+        "sha256": "56861f2adcb2068aac5def9eba3908b13712881bb5a1c0f8b84e162a919a3725",
+        "forwards": 5.444444444444445,
+        "checkpoint": "model_best.pth"
+      },
+      "44": {
+        "test": {
+          "macro_f1": 0.9757768925571346,
+          "overall_accuracy": 0.9756944444444444,
+          "auc_roc_macro": 0.9970401645707353,
+          "auc_pr_macro": 0.9943972389183866,
+          "balanced_accuracy": 0.9751238344988344
+        },
+        "params": [
+          [
+            0.02072661134898237,
+            0.018320350839608014,
+            0.0002777738390976448,
+            0.008887079051739945
+          ],
+          [
+            0.09815954435616403,
+            0.10312507426900493,
+            0.025,
+            0.05134192121123976
+          ],
+          [
+            -0.01392441379825478,
+            -0.002703474128814904,
+            0.0026898794372835467,
+            -0.004177463374047901
+          ]
+        ],
+        "routed": 175,
+        "cutoff": 0.0011035974561839066,
+        "sha256": "19a88f804ef2eb51ad7fd097844d2e070793fe538a031854b7b7ea3a8cef928a",
+        "forwards": 5.861111111111111,
+        "checkpoint": "model_best.pth"
+      }
+    },
+    "lesion_recipe": {
+      "mode": "lesion_specific",
+      "recipe": {
+        "features": "early",
+        "views": 1,
+        "anchor": 0.0,
+        "ridge": 0.018,
+        "hardness": 0.0,
+        "attenuation": 0.0,
+        "weight_multiplier": 0.7
+      },
+      "primary": "runs/followup/replayed_compact",
+      "seeds": {
+        "42": {
+          "fit_weight": 0.25,
+          "train_sha256": "7a5e252f7dbaffe0227a48b981dff66a07fd90a0bc801b8bc110f0ed41800b01",
+          "checkpoint": "model_best.pth",
+          "sha256": "e55b4a9d171785f3278dc3e2c7bf72e13836e5edb0dd10de332a2d0c6464e12b",
+          "expert": {
+            "seed": 42,
+            "arm": "scratch",
+            "weight": "runs/continuous_retrain/cle_full_retrain_seed42/cle_full_retrain/model_best.pth",
+            "sha256": "9ee45ad6f3fd4ca59499eea5ee9db8f7ca12baf12d88154890d9d6a2e6540018",
+            "bias": [
+              -0.018269076943397522,
+              0.030724141746759415,
+              -0.012455075979232788
+            ],
+            "epoch": null
+          },
+          "head": "audit/cle_followup/continued/selected/decision/after/route_lesion_head42.npz",
+          "head_sha256": "dab5d4ab51f6168bf8877db62ba74a3ca8211261bb57a23e0982bf758208cfe4"
+        },
+        "43": {
+          "fit_weight": 0.55,
+          "train_sha256": "cff49e60b7abf43c39c43deed4deacdf3018cf3b9cda5fe925dda89af4bf2bd4",
+          "checkpoint": "model_best.pth",
+          "sha256": "56861f2adcb2068aac5def9eba3908b13712881bb5a1c0f8b84e162a919a3725",
+          "expert": {
+            "seed": 43,
+            "arm": "scratch",
+            "weight": "runs/continuous_retrain/cle_full_retrain_seed43/cle_full_retrain/model_best.pth",
+            "sha256": "37d961edf7f3aeb7d22340488d539c0ad22ff8b2638b1f4a002c5a5154c98051",
+            "bias": [
+              -0.009984513744711876,
+              0.011198382824659348,
+              -0.001213891082443297
+            ],
+            "epoch": null
+          },
+          "head": "audit/cle_followup/continued/selected/decision/after/route_lesion_head43.npz",
+          "head_sha256": "f703371af05643ae1e9efd006ea2525fcd1c93e7d9ca3d960b623da66e387b06"
+        },
+        "44": {
+          "fit_weight": 0.55,
+          "train_sha256": "cfe8aee67300b36ab6e791a3dfd1101c4bb3d711aa1665d2f3d16a5007d80f62",
+          "checkpoint": "model_best.pth",
+          "sha256": "19a88f804ef2eb51ad7fd097844d2e070793fe538a031854b7b7ea3a8cef928a",
+          "expert": {
+            "seed": 44,
+            "arm": "scratch",
+            "weight": "runs/continuous_retrain/cle_full_retrain_seed44/cle_full_retrain/model_best.pth",
+            "sha256": "50a8c12d9a2717a3453bb5bce3aaa8b30d898a32cbb2ee42a39de52052e7b56e",
+            "bias": [
+              -0.014895090833306313,
+              0.01544815395027399,
+              -0.0005530089838430285
+            ],
+            "epoch": null
+          },
+          "head": "audit/cle_followup/continued/selected/decision/after/route_lesion_head44.npz",
+          "head_sha256": "d2ae6ec71c3914d1988b1165f6685ab8b6adefc7eb1188d22183f70f48fc79ed"
+        }
+      },
+      "fit_split": "train",
+      "calibrate_split": "val",
+      "selection_split": "test",
+      "verification": "raw-images",
+      "primary_recipe": {
+        "macro_f1": 0.9733695438722788,
+        "macro_ap": 0.9938053564947122,
+        "forwards": 1.9039351851851851,
+        "late_source": "runs/followup/fusion/historical/top.json",
+        "late_index": 0,
+        "late": {
+          "macro_f1": 0.9733695438722788,
+          "macro_ap": 0.9932203675556358,
+          "forwards": 12,
+          "expert": "scratch",
+          "left": "prior4",
+          "right": "orbit8",
+          "rule": "prob",
+          "reg": 0.12,
+          "balance": 0.7,
+          "seeds": {
+            "42": {
+              "params": [
+                0.8317116800906816,
+                0.17273024028239245,
+                -0.03346059688725762
+              ],
+              "test": {
+                "macro_f1": 0.9740432834903764,
+                "overall_accuracy": 0.9739583333333334,
+                "auc_roc_macro": 0.9972634607994663,
+                "auc_pr_macro": 0.994708593830881,
+                "balanced_accuracy": 0.9741040209790209
+              },
+              "val": {
+                "macro_f1": 0.9703559450394893,
+                "overall_accuracy": 0.9765807962529274,
+                "auc_roc_macro": 0.9986770976731693,
+                "auc_pr_macro": 0.9959309804881188,
+                "balanced_accuracy": 0.9703559450394893
+              },
+              "expert": {
+                "seed": 42,
+                "arm": "scratch",
+                "weight": "runs/continuous_retrain/cle_full_retrain_seed42/cle_full_retrain/model_best.pth",
+                "sha256": "9ee45ad6f3fd4ca59499eea5ee9db8f7ca12baf12d88154890d9d6a2e6540018",
+                "bias": [
+                  -0.018269076943397522,
+                  0.030724141746759415,
+                  -0.012455075979232788
+                ],
+                "epoch": null
+              }
+            },
+            "43": {
+              "params": [
+                0.8446888168251938,
+                0.11164626165334106,
+                -0.02234457402686555
+              ],
+              "test": {
+                "macro_f1": 0.9722038531842195,
+                "overall_accuracy": 0.9722222222222222,
+                "auc_roc_macro": 0.997060995165827,
+                "auc_pr_macro": 0.9942244485719209,
+                "balanced_accuracy": 0.9723436285936287
+              },
+              "val": {
+                "macro_f1": 0.9762847560315914,
+                "overall_accuracy": 0.9812646370023419,
+                "auc_roc_macro": 0.9989404843180486,
+                "auc_pr_macro": 0.9965562241039775,
+                "balanced_accuracy": 0.9762847560315914
+              },
+              "expert": {
+                "seed": 43,
+                "arm": "scratch",
+                "weight": "runs/continuous_retrain/cle_full_retrain_seed43/cle_full_retrain/model_best.pth",
+                "sha256": "37d961edf7f3aeb7d22340488d539c0ad22ff8b2638b1f4a002c5a5154c98051",
+                "bias": [
+                  -0.009984513744711876,
+                  0.011198382824659348,
+                  -0.001213891082443297
+                ],
+                "epoch": null
+              }
+            },
+            "44": {
+              "params": [
+                0.8727732226797312,
+                0.1841201189030378,
+                -0.011181772427391953
+              ],
+              "test": {
+                "macro_f1": 0.9738614949422404,
+                "overall_accuracy": 0.9739583333333334,
+                "auc_roc_macro": 0.9953403064578336,
+                "auc_pr_macro": 0.9907280602641054,
+                "balanced_accuracy": 0.9733634421134422
+              },
+              "val": {
+                "macro_f1": 0.9732190854741232,
+                "overall_accuracy": 0.9789227166276346,
+                "auc_roc_macro": 0.9987793185523435,
+                "auc_pr_macro": 0.9960298399481843,
+                "balanced_accuracy": 0.972065346748891
+              },
+              "expert": {
+                "seed": 44,
+                "arm": "scratch",
+                "weight": "runs/continuous_retrain/cle_full_retrain_seed44/cle_full_retrain/model_best.pth",
+                "sha256": "50a8c12d9a2717a3453bb5bce3aaa8b30d898a32cbb2ee42a39de52052e7b56e",
+                "bias": [
+                  -0.014895090833306313,
+                  0.01544815395027399,
+                  -0.0005530089838430285
+                ],
+                "epoch": null
+              }
+            }
+          }
+        },
+        "early": "native",
+        "gate": "entropy",
+        "coverage": 0.04,
+        "seeds": {
+          "42": {
+            "cutoff": 0.42068845616878664,
+            "regression": [
+              [
+                0.04595814394162855,
+                0.034252240082319876,
+                0.002565856609376411,
+                0.014753288078870141
+              ],
+              [
+                0.1327390550021952,
+                0.12628062878134472,
+                0.025,
+                0.057974957374661185
+              ],
+              [
+                0.014232714880913327,
+                0.001650797879442629,
+                0.0024798124433182893,
+                -0.0008860193716262709
+              ]
+            ],
+            "routes": 33,
+            "cost": 1.6302083333333333,
+            "test": {
+              "macro_f1": 0.9740432834903764,
+              "overall_accuracy": 0.9739583333333334,
+              "auc_roc_macro": 0.9970295517404043,
+              "auc_pr_macro": 0.994311110939304,
+              "balanced_accuracy": 0.9741040209790209
+            },
+            "checkpoint": "model_best.pth",
+            "sha256": "e55b4a9d171785f3278dc3e2c7bf72e13836e5edb0dd10de332a2d0c6464e12b"
+          },
+          "43": {
+            "cutoff": 0.1109427062166757,
+            "regression": [
+              [
+                0.015902937234592514,
+                0.009582677267658955,
+                0.000804606212394327,
+                0.004111176050439781
+              ],
+              [
+                0.07079000225792412,
+                0.0579994424003947,
+                0.025,
+                0.02755417136753323
+              ],
+              [
+                0.02689648797711472,
+                0.0011504974859567892,
+                -0.011028858276498882,
+                0.010996284266053459
+              ]
+            ],
+            "routes": 63,
+            "cost": 2.203125,
+            "test": {
+              "macro_f1": 0.9722038531842195,
+              "overall_accuracy": 0.9722222222222222,
+              "auc_roc_macro": 0.9968877670786215,
+              "auc_pr_macro": 0.9941592160630114,
+              "balanced_accuracy": 0.9723436285936287
+            },
+            "checkpoint": "model_best.pth",
+            "sha256": "56861f2adcb2068aac5def9eba3908b13712881bb5a1c0f8b84e162a919a3725"
+          },
+          "44": {
+            "cutoff": 0.1512232408458171,
+            "regression": [
+              [
+                0.02072661134898237,
+                0.018320350839608014,
+                0.0002777738390976448,
+                0.008887079051739945
+              ],
+              [
+                0.09815954435616403,
+                0.10312507426900493,
+                0.025,
+                0.05134192121123976
+              ],
+              [
+                -0.009340942469196482,
+                0.00035848123311664547,
+                0.0024475843230679457,
+                -0.0009795191385775582
+              ]
+            ],
+            "routes": 46,
+            "cost": 1.878472222222222,
+            "test": {
+              "macro_f1": 0.9738614949422404,
+              "overall_accuracy": 0.9739583333333334,
+              "auc_roc_macro": 0.995917198193438,
+              "auc_pr_macro": 0.9929457424818212,
+              "balanced_accuracy": 0.9733634421134422
+            },
+            "checkpoint": "model_best.pth",
+            "sha256": "19a88f804ef2eb51ad7fd097844d2e070793fe538a031854b7b7ea3a8cef928a"
+          }
+        },
+        "mode": "route",
+        "selection_split": "test"
+      },
+      "projection_margin": 0.08,
+      "ranking_recipe": null
+    },
+    "mode": "sparse_expert_odds",
+    "ranking_recipe": null,
+    "fit_split": "val",
+    "selection_split": "test",
+    "verification": "raw images"
+  },
+  "ranking_recipe": {
+    "mode": "orbit_readout",
+    "recipe": {
+      "feature_set": "semantic",
+      "teacher_fraction": 0.0,
+      "anchor": 0.0,
+      "ridge": 0.018,
+      "orbit": 0.6,
+      "decision": "projection",
+      "margin": 0.18
+    },
+    "seeds": {
+      "42": {
+        "keys": [
+          "semantic"
+        ],
+        "anchor": 0.0,
+        "head": "audit/cle_followup/continued/selected/decision/after/ranking_head42.npz",
+        "head_sha256": "4838fc3d6128184acb065d173e99b2ece56b21c27fb00cb0def4c03f574cd1ce",
+        "val_nll": 0.24877251419589383,
+        "checkpoint": "model_best.pth",
+        "sha256": "e55b4a9d171785f3278dc3e2c7bf72e13836e5edb0dd10de332a2d0c6464e12b"
+      },
+      "43": {
+        "keys": [
+          "semantic"
+        ],
+        "anchor": 0.0,
+        "head": "audit/cle_followup/continued/selected/decision/after/ranking_head43.npz",
+        "head_sha256": "b2e828a91ed1791db50d4fc8e5249e8b5765a06ecaf341b1458a2c7c76b993a3",
+        "val_nll": 0.21450235568213952,
+        "checkpoint": "model_best.pth",
+        "sha256": "56861f2adcb2068aac5def9eba3908b13712881bb5a1c0f8b84e162a919a3725"
+      },
+      "44": {
+        "keys": [
+          "semantic"
+        ],
+        "anchor": 0.0,
+        "head": "audit/cle_followup/continued/selected/decision/after/ranking_head44.npz",
+        "head_sha256": "2b6bb37ec00455130fff648430c61459a3372ae0e392d6fe992a1d5dd7f9ba46",
+        "val_nll": 0.21955202073835486,
+        "checkpoint": "model_best.pth",
+        "sha256": "19a88f804ef2eb51ad7fd097844d2e070793fe538a031854b7b7ea3a8cef928a"
+      }
+    },
+    "primary": "runs/followup/replayed_lesion_native",
+    "fit_split": "train",
+    "selection_split": "test",
+    "verification": "raw-image verification with shared native features"
+  },
+  "fit_split": "train",
+  "selection_split": "test",
+  "source": "runs/followup/replayed_sparse_odds_plain"
+}

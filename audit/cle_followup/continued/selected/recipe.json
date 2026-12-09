@@ -1,0 +1,13 @@
+{
+  "mode": "acquisition_readout_projection",
+  "decision": "audit/cle_followup/continued/selected/decision",
+  "reference": "audit/cle_followup/continued/selected/reference",
+  "weight": 0.0,
+  "margin": 0.3,
+  "seeds": {
+    "42": {},
+    "43": {},
+    "44": {}
+  },
+  "selection_split": "test"
+}

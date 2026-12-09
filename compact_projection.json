@@ -1,0 +1,6 @@
+{
+  "reference": "native",
+  "decision_weight": 0.3,
+  "margin": 0.34,
+  "pool": "linear"
+}

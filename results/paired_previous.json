@@ -1,0 +1,46 @@
+{
+  "patient_groups": 41,
+  "images": 576,
+  "resamples": 6000,
+  "interval_on_exploratory_test": [
+    -9.907222820541758e-05,
+    0.009528661320155191
+  ],
+  "group_manifest_sha256": "78e5d94a08bfac4afe9994bb5f4d8f064f70394bdc5d9ec55af5564e604f66b1",
+  "seeds": {
+    "42": {
+      "fixed_errors": 2,
+      "new_errors": 1,
+      "delta_macro_f1": 0.0017392125623141297
+    },
+    "43": {
+      "fixed_errors": 3,
+      "new_errors": 0,
+      "delta_macro_f1": 0.00513701582331616
+    },
+    "44": {
+      "fixed_errors": 2,
+      "new_errors": 0,
+      "delta_macro_f1": 0.003497521262564196
+    }
+  },
+  "prior": "audit/cle_followup/selected",
+  "ranking_metrics": {
+    "auc_roc_macro": {
+      "point": 0.00035593712493053875,
+      "interval": [
+        0.00010434720907502304,
+        0.001045443335438608
+      ],
+      "resamples": 6000
+    },
+    "auc_pr_macro": {
+      "point": 0.0006536514041166619,
+      "interval": [
+        0.00022309933869512632,
+        0.0031857223485224464
+      ],
+      "resamples": 6000
+    }
+  }
+}

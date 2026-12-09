@@ -1,0 +1,119 @@
+{
+  "configuration": [
+    "semantics",
+    "native",
+    "d4",
+    0.0,
+    0.012,
+    0.0
+  ],
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "source": "semantics",
+      "train_views": "native",
+      "views": "d4",
+      "keys": [
+        "semantic"
+      ],
+      "anchor": 0.0,
+      "penalty": 0.012,
+      "balance": 0.0,
+      "bias": [
+        -0.018269076943397522,
+        0.030724141746759415,
+        -0.012455075979232788
+      ],
+      "head": "audit/cle_followup/continued/selected/reference/head42.npz",
+      "val": {
+        "macro_f1": 0.9670141453938549,
+        "overall_accuracy": 0.9742388758782201,
+        "auc_roc_macro": 0.9982691468287278,
+        "auc_pr_macro": 0.9940356865500158,
+        "balanced_accuracy": 0.9636265281834903
+      },
+      "test": {
+        "macro_f1": 0.957900858929238,
+        "overall_accuracy": 0.9583333333333334,
+        "auc_roc_macro": 0.9974451413654029,
+        "auc_pr_macro": 0.9952301860637726,
+        "balanced_accuracy": 0.9570585664335663
+      },
+      "checkpoint": "model_best.pth",
+      "sha256": "e55b4a9d171785f3278dc3e2c7bf72e13836e5edb0dd10de332a2d0c6464e12b",
+      "head_sha256": "e45f1b73d8e81bfd435b4fc788fd1c96ce3b5bdcf2402fc96258c18201a276ee"
+    },
+    "43": {
+      "seed": 43,
+      "source": "semantics",
+      "train_views": "native",
+      "views": "d4",
+      "keys": [
+        "semantic"
+      ],
+      "anchor": 0.0,
+      "penalty": 0.012,
+      "balance": 0.0,
+      "bias": [
+        -0.009984513744711876,
+        0.011198382824659348,
+        -0.001213891082443297
+      ],
+      "head": "audit/cle_followup/continued/selected/reference/head43.npz",
+      "val": {
+        "macro_f1": 0.9762847560315914,
+        "overall_accuracy": 0.9812646370023419,
+        "auc_roc_macro": 0.9979624841912053,
+        "auc_pr_macro": 0.9932090622496884,
+        "balanced_accuracy": 0.9762847560315914
+      },
+      "test": {
+        "macro_f1": 0.9704247810663108,
+        "overall_accuracy": 0.9704861111111112,
+        "auc_roc_macro": 0.9984447435286006,
+        "auc_pr_macro": 0.9969704004493343,
+        "balanced_accuracy": 0.9704496891996892
+      },
+      "checkpoint": "model_best.pth",
+      "sha256": "56861f2adcb2068aac5def9eba3908b13712881bb5a1c0f8b84e162a919a3725",
+      "head_sha256": "d39396e4db8da3cc9c624b27050f47443a8f1226ec1cc8a79f6b26e40d7a0126"
+    },
+    "44": {
+      "seed": 44,
+      "source": "semantics",
+      "train_views": "native",
+      "views": "d4",
+      "keys": [
+        "semantic"
+      ],
+      "anchor": 0.0,
+      "penalty": 0.012,
+      "balance": 0.0,
+      "bias": [
+        -0.014895090833306313,
+        0.01544815395027399,
+        -0.0005530089838430285
+      ],
+      "head": "audit/cle_followup/continued/selected/reference/head44.npz",
+      "val": {
+        "macro_f1": 0.9734199932094874,
+        "overall_accuracy": 0.9789227166276346,
+        "auc_roc_macro": 0.9984436498076829,
+        "auc_pr_macro": 0.9950122100634525,
+        "balanced_accuracy": 0.9745753543221897
+      },
+      "test": {
+        "macro_f1": 0.9755804234190402,
+        "overall_accuracy": 0.9756944444444444,
+        "auc_roc_macro": 0.9977562113764984,
+        "auc_pr_macro": 0.9957206173201945,
+        "balanced_accuracy": 0.9749660062160063
+      },
+      "checkpoint": "model_best.pth",
+      "sha256": "19a88f804ef2eb51ad7fd097844d2e070793fe538a031854b7b7ea3a8cef928a",
+      "head_sha256": "a6bd806ebfed7388ff5fd415edf998d5c564b9e3a981fa8bac8c79adaeacfcaf"
+    }
+  },
+  "mode": "readout",
+  "selection_split": "test"
+}
